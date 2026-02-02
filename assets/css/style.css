@@ -1,0 +1,140 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: white;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 { margin: 0; color: #1a365d; }
+
+nav a {
+    color: #4a5568;
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover { color: #3182ce; }
+
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h2 { text-align: center; color: #2d3748; margin-bottom: 1.5rem; }
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.primary   { background: #3182ce; color: white; }
+.primary:hover { background: #2b6cb0; }
+
+.edit      { background: #38a169; color: white; }
+.edit:hover { background: #2f855a; }
+
+.delete    { background: #e53e3e; color: white; }
+.delete:hover { background: #c53030; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 0.9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background: #edf2f7;
+    color: #4a5568;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+tr:hover { background: #f7fafc; }
+
+form label { display: block; margin: 0.8rem 0 0.3rem; font-weight: 500; }
+input, select {
+    width: 100%;
+    max-width: 420px;
+    padding: 0.7rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+}
+
+.error { color: #c53030; font-weight: 500; }
+.info  { color: #4a5568; font-style: italic; }
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #718096;
+    font-size: 0.9rem;
+}
+
+/* Autocomplete suggestions */
+#suggestions {
+    position: absolute;
+    background: white;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    max-height: 200px;
+    overflow-y: auto;
+    width: 420px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 10;
+}
+
+#suggestions div {
+    padding: 0.7rem 1rem;
+    cursor: pointer;
+}
+
+#suggestions div:hover {
+    background: #edf2f7;
+}
+.alert.success {
+    background-color: #e6fffa;
+    color: #0c8599;
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+}
+
+.text-muted {
+    color: #868e96;
+    font-size: 0.9rem;
+}
+
+.btn.secondary {
+    background: #6c757d;
+    color: white;
+    margin-left: 10px;
+}
+
+.btn.secondary:hover {
+    background: #5a6268;
+}
